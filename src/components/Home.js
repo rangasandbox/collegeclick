@@ -1,6 +1,5 @@
-import React, { useState } from "react";
+import React from "react";
 function Index() {
-  const [show, setShow] = useState(false);
   return (
     <>
       <div className="bg-white">

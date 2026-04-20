@@ -25,14 +25,14 @@ function IndexPage() {
                         <img
                           className="w-full h-full"
                           src="https://cdn.tuk.dev/assets/templates/prodify/avatar(1).png"
-                          alt
+                          alt=""
                         />
                       </div>
                       <div className="xl:w-20 lg:h-14 lg:w-14 w-10 h-10  xl:h-20 rounded-full">
                         <img
                           className="w-full h-full"
                           src="https://cdn.tuk.dev/assets/templates/prodify/avatar(2).png"
-                          alt
+                          alt=""
                         />
                       </div>
                     </div>
@@ -41,21 +41,21 @@ function IndexPage() {
                         <img
                           className="w-full h-full"
                           src="https://cdn.tuk.dev/assets/templates/prodify/avatar(1).png"
-                          alt
+                          alt=""
                         />
                       </div>
                       <div className="xl:w-20 lg:h-14 lg:w-14 w-10 h-10  xl:h-20 rounded-full mr-3">
                         <img
                           className="w-full h-full"
                           src="https://cdn.tuk.dev/assets/templates/prodify/avatar(2).png"
-                          alt
+                          alt=""
                         />
                       </div>
                       <div className="xl:w-20 lg:h-14 lg:w-14 w-10 h-10  xl:h-20 rounded-full">
                         <img
                           className="w-full h-full"
                           src="https://cdn.tuk.dev/assets/templates/prodify/avatar(3).png"
-                          alt
+                          alt=""
                         />
                       </div>
                     </div>
@@ -64,14 +64,14 @@ function IndexPage() {
                         <img
                           className="w-full h-full"
                           src="https://cdn.tuk.dev/assets/templates/prodify/avatar(1).png"
-                          alt
+                          alt=""
                         />
                       </div>
                       <div className="xl:w-20 lg:h-14 lg:w-14 w-10 h-10  xl:h-20 rounded-full">
                         <img
                           className="w-full h-full"
                           src="https://cdn.tuk.dev/assets/templates/prodify/avatar(3).png"
-                          alt
+                          alt=""
                         />
                       </div>
                     </div>

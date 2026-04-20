@@ -35,8 +35,9 @@ function Index() {
         width="480"
         height="320"
         className="w-80 h-42 grid m-auto border:1px solid #EEE; background:white;"
-        frameborder="0"
+        frameBorder="0"
         scrolling="no"
+        title="CollegeClick newsletter signup"
       ></iframe>
     </div>
   );

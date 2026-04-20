@@ -3,11 +3,8 @@ import {
   CarouselProvider,
   Slider,
   Slide,
-  ButtonBack,
-  ButtonNext,
 } from "pure-react-carousel";
 
-import { Link } from "react-router-dom";
 export default function IndexPage({ name, link, image }) {
   return (
     <>
