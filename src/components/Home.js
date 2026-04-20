@@ -1,6 +1,6 @@
-import React, { useState } from "react";
+import React from "react";
+
 function Index() {
-  const [show, setShow] = useState(false);
   return (
     <>
       <div className="bg-white">
@@ -17,9 +17,12 @@ function Index() {
             </p>
           </div>
           <div className="flex justify-center items-center">
-            <button className="focus:outline-none bg-indigo-700 transition duration-150 ease-in-out hover:bg-indigo-600 rounded text-white px-4 sm:px-10 py-2 sm:py-4 text-sm">
+            <a
+              href="#book-grid"
+              className="focus:outline-none bg-indigo-700 transition duration-150 ease-in-out hover:bg-indigo-600 rounded text-white px-4 sm:px-10 py-2 sm:py-4 text-sm"
+            >
               Get Started
-            </button>
+            </a>
           </div>
         </div>
       </div>

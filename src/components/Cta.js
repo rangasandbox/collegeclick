@@ -1,89 +1,41 @@
 import React from "react";
-function IndexPage() {
+
+function Cta() {
   return (
-    <>
-      <div className="mx-auto container py-12 px-4">
-        <div className="w-full flex justify-center">
-          <div className="w-full md:w-11/12 xl:w-10/12 bg-gradient-to-r from-indigo-500 to-indigo-700 md:py-8 md:px-8  px-5 py-4 xl:px-12 xl:py-16">
-            <div>
-              <div className="flex flex-wrap items-center md:flex-row flex-col-reverse">
-                <div className="md:w-2/3 w-full pb-6 md:pb-0 md:pr-6 flex-col md:block flex  items-center justify-center md:pt-0 pt-4 ">
-                  <h1 className="text-xl mb-8 md:text-2xl lg:text-4xl xl:text-5xl lg:w-10/12 text-white font-black leading-tight md:text-left text-center ">
-                    Become a member and start building the next big thing
-                  </h1>
-                  <a
-                    href="https://discord.gg/JkaHwKmX3W"
-                    className="mt-5 lg:mt-12 py-3 lg:py-4 px-4  lg:px-6 bg-white font-bold text-indigo-700 rounded-lg text-sm lg:text-lg xl:text-xl hover:opacity-90"
-                  >
-                    Join the community
-                  </a>
-                </div>
-                <div className="md:w-1/3 w-full">
-                  <div className="flex flex-col items-center justify-center">
-                    <div className="flex items-center mt-8">
-                      <div className="xl:w-20 lg:h-14 lg:w-14 w-10 h-10  xl:h-20 rounded-full mr-3">
-                        <img
-                          className="w-full h-full"
-                          src="https://cdn.tuk.dev/assets/templates/prodify/avatar(1).png"
-                          alt
-                        />
-                      </div>
-                      <div className="xl:w-20 lg:h-14 lg:w-14 w-10 h-10  xl:h-20 rounded-full">
-                        <img
-                          className="w-full h-full"
-                          src="https://cdn.tuk.dev/assets/templates/prodify/avatar(2).png"
-                          alt
-                        />
-                      </div>
-                    </div>
-                    <div className="flex items-center mt-4">
-                      <div className="xl:w-20 lg:h-14 lg:w-14 w-10 h-10  xl:h-20 rounded-full mr-3">
-                        <img
-                          className="w-full h-full"
-                          src="https://cdn.tuk.dev/assets/templates/prodify/avatar(1).png"
-                          alt
-                        />
-                      </div>
-                      <div className="xl:w-20 lg:h-14 lg:w-14 w-10 h-10  xl:h-20 rounded-full mr-3">
-                        <img
-                          className="w-full h-full"
-                          src="https://cdn.tuk.dev/assets/templates/prodify/avatar(2).png"
-                          alt
-                        />
-                      </div>
-                      <div className="xl:w-20 lg:h-14 lg:w-14 w-10 h-10  xl:h-20 rounded-full">
-                        <img
-                          className="w-full h-full"
-                          src="https://cdn.tuk.dev/assets/templates/prodify/avatar(3).png"
-                          alt
-                        />
-                      </div>
-                    </div>
-                    <div className="flex items-center mt-4">
-                      <div className="xl:w-20 lg:h-14 lg:w-14 w-10 h-10  xl:h-20 rounded-full mr-3">
-                        <img
-                          className="w-full h-full"
-                          src="https://cdn.tuk.dev/assets/templates/prodify/avatar(1).png"
-                          alt
-                        />
-                      </div>
-                      <div className="xl:w-20 lg:h-14 lg:w-14 w-10 h-10  xl:h-20 rounded-full">
-                        <img
-                          className="w-full h-full"
-                          src="https://cdn.tuk.dev/assets/templates/prodify/avatar(3).png"
-                          alt
-                        />
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
+    <section className="mx-auto container px-4 py-16">
+      <div className="overflow-hidden rounded-3xl bg-gradient-to-r from-indigo-700 via-indigo-600 to-purple-600 px-6 py-10 shadow-xl md:px-10 lg:px-14">
+        <div className="flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
+          <div className="max-w-2xl text-white">
+            <p className="text-sm font-semibold uppercase tracking-[0.3em] text-indigo-100">
+              Discover your next favorite read
+            </p>
+            <h2 className="mt-4 text-3xl font-extrabold leading-tight md:text-4xl lg:text-5xl">
+              Explore curated books and keep learning every week.
+            </h2>
+            <p className="mt-4 max-w-xl text-base text-indigo-100 md:text-lg">
+              Browse hand-picked recommendations, then join the newsletter to get
+              fresh ideas, resources, and reading inspiration delivered to you.
+            </p>
+          </div>
+
+          <div className="flex flex-col gap-4 sm:flex-row lg:flex-col xl:flex-row">
+            <a
+              href="#book-grid"
+              className="rounded-lg bg-white px-6 py-3 text-center text-sm font-bold text-indigo-700 transition duration-150 ease-in-out hover:bg-indigo-50"
+            >
+              Explore Books
+            </a>
+            <a
+              href="#newsletter"
+              className="rounded-lg border border-white/60 px-6 py-3 text-center text-sm font-bold text-white transition duration-150 ease-in-out hover:bg-white/10"
+            >
+              Join Newsletter
+            </a>
           </div>
         </div>
       </div>
-    </>
+    </section>
   );
 }
 
-export default IndexPage;
+export default Cta;
